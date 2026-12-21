@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gift Drop</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <main>
+      <header>
+        <h1>Gift <span>Drop</span></h1>
+        <p>Stack the gifts before the sleigh leaves</p>
+      </header>
+      <div class="table">
+        <div class="frame">
+          <div id="garland" aria-hidden="true"></div>
+          <canvas id="well"></canvas>
+          <div id="overlay" hidden>
+            <strong id="overlay-title"></strong>
+            <span id="overlay-hint"></span>
+          </div>
+        </div>
+        <aside>
+          <section class="card score">
+            <h2>Score</h2>
+            <output id="score">0</output>
+          </section>
+          <section class="card pair">
+            <div>
+              <h2>Rows</h2>
+              <output id="rows">0</output>
+            </div>
+            <div>
+              <h2>Level</h2>
+              <output id="level">1</output>
+            </div>
+          </section>
+          <section class="card">
+            <h2>Next gift</h2>
+            <canvas id="next" width="130" height="96"></canvas>
+          </section>
+          <section class="card rules">
+            <h2>Rules</h2>
+            <ul>
+              <li>A completed row disappears</li>
+              <li>Each cleared row: <b>100 points</b></li>
+              <li>Every 5 rows the gifts fall faster</li>
+            </ul>
+            <p><kbd>←</kbd> <kbd>→</kbd> move · <kbd>↑</kbd> turn · <kbd>↓</kbd> down · <kbd>Space</kbd> drop · <kbd>P</kbd> pause</p>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
